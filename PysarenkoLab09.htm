@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об'єднана Лабораторна Робота №9 (PysarenkoLab09-Combined)</title>
+    
+    <style>
+        body { font-family: 'Roboto', sans-serif; padding: 20px; background-color: #eef2f6; }
+        
+        /* Загальний стиль для розділення секцій */
+        section { 
+            margin-bottom: 40px; 
+            padding: 20px; 
+            border: 1px solid #c9d2dd; 
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        h1 { text-align: center; color: #1e3a8a; border-bottom: 3px double #93c5fd; padding-bottom: 15px; margin-bottom: 30px; }
+
+        /* ======================================================= */
+        /* === СТИЛІ ДЛЯ ЗАВДАННЯ 1: Класи для H2 (#task1) === */
+        /* ======================================================= */
+        #task1 h2 { font-family: 'Tahoma', sans-serif; margin-top: 20px; }
+        
+        /* 1. Клас для заголовка: Червоний, курсив */
+        #task1 .header-red-italic {
+            color: #b91c1c; /* Червоний */
+            font-style: italic;
+            border-left: 5px solid #ef4444;
+            padding-left: 10px;
+        }
+
+        /* 2. Клас для заголовка: Синій, великі літери */
+        #task1 .header-blue-uppercase {
+            color: #1d4ed8; /* Синій */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-align: center;
+            background-color: #dbeafe;
+            padding: 5px 0;
+        }
+
+        /* 3. Клас для заголовка: Зелений, підкреслений */
+        #task1 .header-green-underline {
+            color: #059669; /* Зелений */
+            text-decoration: underline;
+            font-weight: bold;
+            font-size: 24px;
+        }
+        
+        /* ======================================================= */
+        /* === СТИЛІ ДЛЯ ЗАВДАННЯ 2: Незалежні Класи (#task2) === */
+        /* ======================================================= */
+        #task2 { background-color: #f0fdf4; }
+        
+        /* 1. Клас для назви розділу/блоку */
+        #task2 .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #16a34a; /* Насичений зелений */
+            margin-top: 30px;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #6ee7b7;
+        }
+
+        /* 2. Клас для основного тексту */
+        #task2 .main-text {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #333333;
+            text-align: justify;
+        }
+
+        /* 3. Клас для виноски/цитати */
+        #task2 .footnote {
+            font-size: 12px;
+            color: #78350f; /* Коричневий */
+            background-color: #fef3c7;
+            padding: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        /* ======================================================= */
+        /* === СТИЛІ ДЛЯ ЗАВДАННЯ 3: Класи Menu та Small (#task3) === */
+        /* ======================================================= */
+        #task3 { background-color: #e0f7fa; }
+        
+        /* Клас для елементів меню */
+        #task3 .menu {
+            list-style: none; 
+            padding: 0;
+            margin: 20px 0;
+            background-color: #00bcd4; 
+            text-align: center;
+        }
+        #task3 .menu li {
+            display: inline; 
+            margin: 0 15px;
+        }
+        #task3 .menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            padding: 10px 15px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        #task3 .menu a:hover {
+            background-color: #00838f;
+        }
+
+        /* Клас для невеликих інформаційних повідомлень */
+        #task3 .small-info {
+            font-size: 10px; 
+            color: #757575; 
+            margin-top: 50px;
+            border-top: 1px dashed #bdbdbd;
+            padding-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Лабораторна Робота №9: Використання Класів CSS (Pysarenko)</h1>
+
+    <section id="task1">
+        <h2>1. Класи для Заголовків H2 (PysarenkoLab09-1)</h2>
+        
+        <h2 class="header-red-italic">Розділ I: Тестування Класу 1 (Червоний Курсив)</h2>
+        <p>Перший тип заголовка використовує червоний колір і курсив для виділення.</p>
+        
+        <h2 class="header-blue-uppercase">Розділ II: Тестування Класу 2 (Синій Великі Літери)</h2>
+        <p>Цей заголовок виконаний синім кольором і всі його літери перетворені на великі.</p>
+        
+        <h2 class="header-green-underline">Розділ III: Тестування Класу 3 (Зелений Підкреслений)</h2>
+        <p>Третій заголовок має зелений колір і підкреслення, демонструючи інший стиль.</p>
+        
+        <h2 class="header-red-italic">Розділ IV: Повторне Використання Класу 1</h2>
+        <p>Класи можуть бути використані багато разів у межах одного документа.</p>
+    </section>
+
+    <section id="task2">
+        <h2>2. Незалежні Класи (PysarenkoLab09-2)</h2>
+
+        <div class="section-title">Вступ до Багаторазових Класів</div>
+        
+        <p class="main-text">
+            Створення класів, не прив'язаних до конкретних тегів, робить CSS гнучкішим. Клас `.main-text` може бути застосований до будь-якого елемента, що містить основний текст, незалежно від того, це &lt;p&gt;, &lt;div&gt; чи інший тег.
+        </p>
+        
+        <p class="footnote">
+            Виноска: Клас `.footnote` ідеально підходить для невеликих заміток, цитат або попереджень. Його стиль виділяє інформацію, але не прив'язує її до певного типу елемента.
+        </p>
+
+        <h3 class="section-title">Переваги Гнучких Класів</h3>
+        
+        <div class="main-text">
+            Гнучкі класи спрощують підтримку коду та дозволяють легко змінювати дизайн, застосовуючи один клас до десятків різних елементів.
+        </div>
+    </section>
+
+    <section id="task3">
+        <h2>3. Класи Menu та Small (PysarenkoLab09-3)</h2>
+        
+        <p>Меню, оформлене за допомогою класу `.menu`:</p>
+        <ul class="menu">
+            <li><a href="#">Головна</a></li>
+            <li><a href="#">Про нас</a></li>
+            <li><a href="#">Проєкти</a></li>
+            <li><a href="#">Контакти</a></li>
+        </ul>
+
+        <p style="margin-top: 30px;">
+            Основний зміст сторінки...
+        </p>
+
+        
+    </section>
+
+</body>
+</html>
